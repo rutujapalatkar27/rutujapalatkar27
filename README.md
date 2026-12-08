@@ -1,5 +1,5 @@
 - 👋 Hi, I’m Rutuja 
-- 👀 I’m a gradate student at San Jose State University studying Computer Engineering.
+- 👀 I’m a gradated from San Jose State University in the field Computer Engineering.
 - 🌱 I’m currently learning Full Stack Development and Cloud Technologies. 
 - 💞️ In my leisure time I like to sing, do yoga, play ukulele and dance. 
 - 📫 How to reach me at my email rutujapalatka27@gmail.com or check out my LinkedIn profile https://www.linkedin.com/in/rutujapalatkar/ 
